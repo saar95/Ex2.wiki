@@ -3,8 +3,6 @@ The second assignment in OPP course
 
 **Names: Saar Barel & Almog Reuveny.**
 
-Saar barel done all the job and almog was sitting on the dick most of the time.
-
 In this assignment, we built a directional weighted graph by data structures.
 We implement the graph methods by playing a pokemon chasing game.
 We have game server that randomly summons pokemons in different GEO locations at the graph.
