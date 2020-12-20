@@ -19,9 +19,10 @@ In this class we wrote our algorithem for catching the pokemons as fast as we ca
 * After entering the right ID and level, the user will be request to press the start button and the game will begin.
 
 ### Methods
-   **-matchPokemonsToAgents:**build a HashMap for the agents, for each agent there is a pokemon
+   **-matchPokemonsToAgents:** build a HashMap for the agents, for each agent there is a pokemon
     and a list that represents the path of nodes from where the agent located to where his pokemon
     located by target the pokemons and send an agent to them by calculating the shortest distance
-    from the pokemon to the agents.                       
+    from the pokemon to the agents. 
+                      
    **-moveAgents:** choses the next destination for each agent by using the HashMap that given 
     from the matchPokemonsToAgents method.  
