@@ -6,6 +6,7 @@ The second assignment in OPP course
 In this assignment, we built a directional weighted graph by data structures.
 We implement the graph methods by playing a pokemon chasing game.
 We have game server that randomly summons pokemons in different GEO locations at the graph.
+
 The purpose of this assignment is to catch all the pokemons in the most optimal way.
 When an agent catches a Pokemon he gets speed.
 The higher the Pokemon value, the more speed the agent gets.
