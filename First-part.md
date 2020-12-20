@@ -26,3 +26,7 @@
      The calculation using PriorityQueue to find the lowest weight neighbor.
 
      Returns the shortest path consider edge's weight.
+
+### Main data structure
+
+**HashMap<Integer, HashMap<Integer, edge_data>>** - For each node their is a HashMap which represents a collection of all its neighbors and a collection of edges between them.
