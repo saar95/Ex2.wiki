@@ -3,8 +3,11 @@ The second assignment in OPP course
 
 **Names: Saar Barel & Almog Reuveny.**
 
-In this assignment we built a directional weighted graph by data structures and running 
-pokemons game by catching them with agents and gain points by each catch .
+In this assignment, we built a directional weighted graph by data structures.
+We implement the graph methods by playing a pokemon chasing game.
+We have game server that randomly summons pokemons in different GEO locations at the graph.
+The purpose of this assignment is to catch all the pokemons 
+and running pokemons game by catching them with agents and gain points by each catch .
 
 
 We used hashMap,Queue,List and Stack.
