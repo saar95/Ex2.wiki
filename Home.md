@@ -24,7 +24,6 @@ We used hashMap,Queue,List and Stack.
 enter your ID and the number of level (need to press space between them).
 
 **2.**Use the command promp and write the command line "java -jar Ex2.jar" .
-
 You will be request to enter your ID and the number of level you want to play
 and then press the button "start".
 
